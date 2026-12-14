@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450">
+  <!-- Background -->
+  <rect width="800" height="450" fill="#f5f7fa"/>
+  
+  <!-- Header -->
+  <rect x="0" y="0" width="800" height="60" fill="#2c3e50"/>
+  <text x="20" y="38" font-family="Arial" font-size="22" fill="white">Payroll Management System</text>
+  <circle cx="760" cy="30" r="15" fill="#34495e"/>
+  <text x="760" y="35" font-family="Arial" font-size="12" fill="white" text-anchor="middle">A</text>
+  
+  <!-- Sidebar -->
+  <rect x="0" y="60" width="200" height="390" fill="#34495e"/>
+  
+  <!-- Navigation Items -->
+  <rect x="0" y="60" width="200" height="50" fill="#2980b9"/>
+  <text x="50" y="90" font-family="Arial" font-size="14" fill="white">Dashboard</text>
+  
+  <text x="50" y="140" font-family="Arial" font-size="14" fill="white">Employees</text>
+  <text x="50" y="190" font-family="Arial" font-size="14" fill="white">Attendance</text>
+  <text x="50" y="240" font-family="Arial" font-size="14" fill="white">Payroll</text>
+  <text x="50" y="290" font-family="Arial" font-size="14" fill="white">Reports</text>
+  <text x="50" y="340" font-family="Arial" font-size="14" fill="white">Settings</text>
+  
+  <!-- Main Content -->
+  <rect x="220" y="80" width="560" height="50" fill="white" rx="5" ry="5"/>
+  <text x="240" y="110" font-family="Arial" font-size="18" fill="#2c3e50">Dashboard</text>
+  
+  <!-- Stat Cards -->
+  <rect x="220" y="150" width="130" height="100" fill="white" rx="5" ry="5"/>
+  <text x="285" y="190" font-family="Arial" font-size="24" fill="#2980b9" text-anchor="middle">12</text>
+  <text x="285" y="220" font-family="Arial" font-size="12" fill="#7f8c8d" text-anchor="middle">Total Employees</text>
+  
+  <rect x="370" y="150" width="130" height="100" fill="white" rx="5" ry="5"/>
+  <text x="435" y="190" font-family="Arial" font-size="24" fill="#2980b9" text-anchor="middle">8</text>
+  <text x="435" y="220" font-family="Arial" font-size="12" fill="#7f8c8d" text-anchor="middle">Present Today</text>
+  
+  <rect x="520" y="150" width="130" height="100" fill="white" rx="5" ry="5"/>
+  <text x="585" y="190" font-family="Arial" font-size="24" fill="#2980b9" text-anchor="middle">180</text>
+  <text x="585" y="220" font-family="Arial" font-size="12" fill="#7f8c8d" text-anchor="middle">Hours This Month</text>
+  
+  <rect x="670" y="150" width="130" height="100" fill="white" rx="5" ry="5"/>
+  <text x="735" y="190" font-family="Arial" font-size="24" fill="#2980b9" text-anchor="middle">3</text>
+  <text x="735" y="220" font-family="Arial" font-size="12" fill="#7f8c8d" text-anchor="middle">Pending Payments</text>
+  
+  <!-- Charts -->
+  <rect x="220" y="270" width="270" height="160" fill="white" rx="5" ry="5"/>
+  <text x="240" y="300" font-family="Arial" font-size="16" fill="#2980b9">Attendance Overview</text>
+  <rect x="240" y="320" width="230" height="90" fill="#f9f9f9" rx="3" ry="3"/>
+  <text x="355" y="370" font-family="Arial" font-size="12" fill="#95a5a6" text-anchor="middle">Attendance data visualization</text>
+  
+  <rect x="510" y="270" width="270" height="160" fill="white" rx="5" ry="5"/>
+  <text x="530" y="300" font-family="Arial" font-size="16" fill="#2980b9">Payroll Summary</text>
+  <rect x="530" y="320" width="230" height="90" fill="#f9f9f9" rx="3" ry="3"/>
+  <text x="645" y="370" font-family="Arial" font-size="12" fill="#95a5a6" text-anchor="middle">Payroll data visualization</text>
+  
+  <!-- Footer -->
+  <rect x="0" y="450" width="800" height="40" fill="#2c3e50"/>
+  <text x="400" y="475" font-family="Arial" font-size="12" fill="white" text-anchor="middle">© 2023 Payroll Management System</text>
+</svg>
